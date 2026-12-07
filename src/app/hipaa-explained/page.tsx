@@ -241,7 +241,7 @@ const FAQ = [
   },
   {
     q: "What happens if my Security Officer (you) makes a mistake?",
-    a: "If a mistake on our side contributes to a breach, we own our part of the response — documenting what happened, coordinating with you and HHS, and helping fix the underlying issue. As part of every engagement we ask both sides to maintain their own appropriate insurance so neither party is left exposed if something goes wrong.",
+    a: "If a mistake on our side contributes to a breach, we own our part of the response — documenting what happened, coordinating with you and HHS, and helping fix the underlying issue. We also recommend that every covered client carry their own appropriate coverage, since the regulated party in a HIPAA breach is you.",
   },
   {
     q: "What does HIPAA cover and what does it not cover?",

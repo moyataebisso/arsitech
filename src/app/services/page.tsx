@@ -9,6 +9,8 @@ import {
   ComputerDesktopIcon,
   CloudArrowUpIcon,
   LifebuoyIcon,
+  WrenchScrewdriverIcon,
+  ClipboardDocumentCheckIcon,
 } from "@heroicons/react/24/outline";
 import { ShieldCheckIcon as ShieldCheckSolid } from "@heroicons/react/24/solid";
 import Link from "next/link";
@@ -29,9 +31,30 @@ type ServiceBlock = {
   body: string;
   fineprint?: string;
   price?: string;
+  href?: string;
 };
 
 const IT_BLOCKS: ServiceBlock[] = [
+  {
+    id: "readiness-check",
+    icon: ClipboardDocumentCheckIcon,
+    title: "Security Readiness Check",
+    body:
+      "A one-week review of your Microsoft 365 or Google Workspace, every computer, your backups, your email domain, and your internet-facing systems. You get a written report with ranked findings and a priced fix plan. Credited to your first month if you start a plan within 30 days.",
+    fineprint: "About one week, written report",
+    price: "$750 (1–10 staff) · $1,250 (11–25 staff)",
+    href: "/security",
+  },
+  {
+    id: "tech-rescue",
+    icon: WrenchScrewdriverIcon,
+    title: "Tech Rescue",
+    body:
+      "Fixes, resets, malware cleanup and new-computer setup for business clients. Remote diagnosis is free, we quote before any work, and if we can't fix it, you pay no labor. Onsite visits have a $50 trip fee, credited to the repair.",
+    fineprint: "No fix, no fee. Business computers only.",
+    price: "$95/hr remote · $125/hr onsite",
+    href: "/security",
+  },
   {
     id: "m365",
     icon: ServerStackIcon,
@@ -111,8 +134,8 @@ const HIPAA_BLOCKS: ServiceBlock[] = [
     icon: BellAlertIcon,
     title: "When something goes wrong, someone answers.",
     body:
-      "Incident response, containment, and breach determination — including nights and weekends.",
-    fineprint: "Included in monthly retainer",
+      "Containment, investigation and breach determination. Security incidents are acknowledged within 2 hours, 7 am–10 pm every day.",
+    fineprint: "Included in monthly plans; $250/hr otherwise",
   },
 ];
 
@@ -138,11 +161,35 @@ function BlockCard({ block, index }: { block: ServiceBlock; index: number }) {
               <p className="text-xs text-text-muted mb-3">{block.fineprint}</p>
             )}
             <p className="text-text-light leading-relaxed mb-4">{block.body}</p>
-            {block.price && (
-              <div className="inline-flex items-center bg-light-accent text-primary text-sm font-semibold px-4 py-2 rounded-lg">
-                {block.price}
-              </div>
-            )}
+            <div className="flex flex-wrap items-center gap-4">
+              {block.price && (
+                <div className="inline-flex items-center bg-light-accent text-primary text-sm font-semibold px-4 py-2 rounded-lg">
+                  {block.price}
+                </div>
+              )}
+              {block.href && (
+                <Link
+                  href={block.href}
+                  className="inline-flex items-center gap-1.5 text-accent hover:text-accent-dark font-semibold text-sm transition-colors"
+                >
+                  Learn more
+                  <svg
+                    className="w-4 h-4"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    stroke="currentColor"
+                    aria-hidden="true"
+                  >
+                    <path
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      strokeWidth={2}
+                      d="M17 8l4 4m0 0l-4 4m4-4H3"
+                    />
+                  </svg>
+                </Link>
+              )}
+            </div>
           </div>
         </div>
       </article>

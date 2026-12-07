@@ -17,7 +17,7 @@ const HOW_WE_WORK = [
     icon: UsersIcon,
     title: "We start small.",
     body:
-      "We don't take Fortune 500 clients. Our entire business model is designed around the small and local end of the market — restaurants, group homes, transport companies, nonprofits, clinics. The kinds of businesses that can't afford an MSP or a HIPAA consultant but still deserve good tech.",
+      "Our entire business model is designed around the small and local end of the market — restaurants, group homes, transport companies, nonprofits, clinics. The kinds of businesses that can't afford an MSP or a dedicated compliance consultant but still deserve good tech.",
   },
   {
     icon: CubeIcon,
@@ -360,11 +360,7 @@ export default function AboutPage() {
                   </p>
 
                   <p className="text-lg leading-relaxed">
-                    Currently, I work as a <strong className="text-white">Power Substation Communication Engineer at Hatch (Canada)</strong> as a Professional Consultant, working on Xcel Energy utility projects. This combines my engineering expertise with real-world infrastructure experience.
-                  </p>
-
-                  <p className="text-lg leading-relaxed">
-                    I founded Arsi Technology Group to help Minnesota businesses navigate the complex world of technology. With experience at companies like <strong className="text-white">Xcel Energy</strong>, <strong className="text-white">Optum/United Health Group</strong>, and various tech startups, I bring enterprise-level expertise to businesses of all sizes.
+                    By day, I&apos;m an engineer working on communications and cybersecurity for electric utility substations, where a security failure has real-world consequences. I founded Arsi Technology Group to bring that same discipline to small businesses across Minnesota.
                   </p>
                 </div>
 

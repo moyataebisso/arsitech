@@ -32,22 +32,22 @@ const CARDS: Card[] = [
   },
   {
     icon: ServerStackIcon,
-    title: "Business IT",
+    title: "Security & IT",
     body:
-      "Microsoft 365, business email, domains, staff laptops, and security. The stuff that breaks when nobody's watching it.",
-    price: "Custom",
-    ctaLabel: "See services",
-    ctaHref: "/services",
+      "We check your computers, email and backups, fix what's weak, and keep it that way.",
+    price: "from $450/mo",
+    ctaLabel: "See Security & IT",
+    ctaHref: "/security",
     external: false,
   },
   {
     icon: ShieldCheckIcon,
-    title: "HIPAA Compliance",
+    title: "Compliance",
     body:
-      "Your named Security Officer, risk assessment, vendor agreements, and staff training. For Minnesota home care, assisted living, and clinics.",
-    price: "$750/mo",
-    ctaLabel: "See services",
-    ctaHref: "/services",
+      "Your named HIPAA Security Officer or FTC Safeguards Qualified Individual, a risk assessment, policies and training.",
+    price: "from $750/mo",
+    ctaLabel: "See solutions",
+    ctaHref: "/solutions",
     external: false,
   },
 ];

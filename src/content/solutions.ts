@@ -50,7 +50,7 @@ export const solutions: Solution[] = [
       "Helpdesk for your staff",
     ],
     proof:
-      "Designated HIPAA Security Officer services for Minnesota 245D and HCBS providers, covering annual Security Risk Assessment, Security Rule policies, workforce training, Microsoft 365 and endpoint administration, and incident response readiness with a documented breach clock.",
+      "Today we serve as the designated HIPAA Security Officer for a licensed Minnesota 144G and 245D provider: Microsoft 365, Entra ID and Intune administration, BitLocker-encrypted laptops, a Security Risk Analysis on the HHS OCR tool, signed vendor agreements, and same-day containment of a phishing attack.",
     faq: [
       {
         q: "Do you replace our administrator?",
@@ -86,7 +86,7 @@ export const solutions: Solution[] = [
       },
       {
         title: "Shared devices and standing admin rights",
-        body: "Most incidents we see in this sector trace back to a daily-use account holding local administrator rights. It is the single control that most often would have stopped the attack.",
+        body: "A common root cause in care-sector incidents is a daily-use account holding local administrator rights. Removing that is among the single controls most likely to have stopped the attack.",
       },
       {
         title: "Nobody has run the assessment",
@@ -105,7 +105,7 @@ export const solutions: Solution[] = [
       "Helpdesk for your staff",
     ],
     proof:
-      "Fractional HIPAA Security Officer, Microsoft 365 administration, device management, and Security Rule program work built for Minnesota 144A home care and 144G assisted living providers in the five-to-fifty staff range.",
+      "For a licensed Minnesota assisted living and 245D provider, we run the HIPAA security program day to day: managed Microsoft 365 and laptops, a written risk analysis, signed vendor agreements, and incident response when it counts.",
     faq: [
       {
         q: "We use an EHR vendor. Does that cover us?",
@@ -160,7 +160,7 @@ export const solutions: Solution[] = [
       "Microsoft 365 administration, endpoint protection, and backup",
     ],
     proof:
-      "Written Information Security Plans, designated Qualified Individual services, MFA and encryption evidence, vendor oversight, and workforce training built to the nine FTC Safeguards elements and IRS Publication 4557 for Minnesota tax and accounting firms.",
+      "We build your WISP the same way we run security for HIPAA-covered clients: a named security lead, MFA and encryption with dated evidence, vendor agreements, staff training and a written incident plan.",
     faq: [
       {
         q: "I am a sole practitioner working from home. Does this apply?",
@@ -175,9 +175,9 @@ export const solutions: Solution[] = [
         a: "Yes, and it is usually cheaper combined. Most of the technical Safeguards requirements are things a managed IT provider is already doing.",
       },
     ],
-    ctaHeading: "Free WISP gap check before renewal season",
+    ctaHeading: "Get your WISP in place before filing season",
     ctaBody:
-      "Thirty minutes against the nine Safeguards elements. You get a written gap list you can act on with or without us.",
+      "WISP Starter: $950 for firms with 1–5 staff, including the written plan, MFA on email and tax software, an encryption check and one staff training session. Book by January 31.",
   },
   {
     slug: "cyber-insurance-readiness",
@@ -214,7 +214,7 @@ export const solutions: Solution[] = [
       "A remediation report you can attach to your submission",
     ],
     proof:
-      "Renewal-ready programs for Minnesota small businesses: MFA rollout with documented evidence, tested backup restores, a written incident response plan, endpoint protection, removal of standing administrator rights, and a named security lead for the carrier application.",
+      "The controls carriers ask about (enforced MFA, encrypted and managed laptops, tested backups, a written incident plan) are the controls we run today for a HIPAA-covered client. Our Readiness Check matches every finding to your carrier's questionnaire.",
     faq: [
       {
         q: "How long before my renewal should we start?",
@@ -269,7 +269,7 @@ export const solutions: Solution[] = [
       "Optional: website, booking, and digital operations support",
     ],
     proof:
-      "Managed IT and data-handling programs built for Minnesota Type III and school bus contractors: Microsoft 365 and email security, driver-file and student-record handling reviewed against district contract terms, account lifecycle for drivers and office staff, endpoint protection, and a written incident response plan.",
+      "We provide digital operations support to a Saint Paul Type III student transportation company: a website migration, a driver-recruiting site and a dispatch system.",
     faq: [
       {
         q: "We are a small operator with a dozen drivers. Is this oversized for us?",

@@ -10,22 +10,22 @@ export default function HeroSection() {
           </h1>
 
           <p className="text-lg md:text-xl text-text-dark mb-10 leading-relaxed">
-            We build and manage technology for small businesses and healthcare providers across Minnesota — websites, business IT, and HIPAA compliance. Three services. One person who knows your business.
+            We build, secure and manage technology for small businesses and care providers across Minnesota: websites, IT and security, and compliance. One person who knows your business.
           </p>
 
           <div className="flex flex-col sm:flex-row gap-4">
+            <Link
+              href="/readiness-check"
+              className="inline-flex items-center justify-center bg-accent hover:bg-accent-dark text-white px-8 py-4 rounded-lg font-semibold text-lg transition-colors"
+            >
+              Book a Security Readiness Check
+            </Link>
             <a
               href="#what-we-do"
-              className="inline-flex items-center justify-center bg-accent hover:bg-accent-dark text-white px-8 py-4 rounded-lg font-semibold text-lg transition-colors"
+              className="inline-flex items-center justify-center border-2 border-primary/40 text-primary px-8 py-4 rounded-lg font-semibold text-lg hover:bg-primary/5 transition-colors"
             >
               See What We Do
             </a>
-            <Link
-              href="/contact"
-              className="inline-flex items-center justify-center border-2 border-primary/40 text-primary px-8 py-4 rounded-lg font-semibold text-lg hover:bg-primary/5 transition-colors"
-            >
-              Book a Free Consultation
-            </Link>
           </div>
         </div>
       </div>
